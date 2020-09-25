@@ -1,4 +1,3 @@
-# TODO
 - [X] Add command line arguments
 - [X] Scrape all links in a file
 - [X] Scrape all links in a URL
